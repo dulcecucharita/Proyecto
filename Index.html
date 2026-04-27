@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dulce Cucharita</title>
+
+<style>
+:root{
+--rosa:#f06292;
+--celeste:#6ec1e4;
+--crema:#fff6f8;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Arial, Helvetica, sans-serif;
+background:var(--crema);
+color:#333;
+}
+
+/* HEADER */
+header{
+background:linear-gradient(90deg,var(--rosa),var(--celeste));
+text-align:center;
+padding:30px 20px;
+color:white;
+}
+
+header img{
+width:250px;
+border-radius:50%;
+
+}
+
+header h1{
+font-size:45px;
+margin-top:15px;
+}
+
+header p{
+font-size:20px;
+margin-top:10px;
+}
+
+/* NAV */
+nav{
+background:white;
+display:flex;
+justify-content:center;
+gap:30px;
+padding:15px;
+box-shadow:0 3px 10px rgba(0,0,0,.08);
+position:sticky;
+top:0;
+z-index:100;
+}
+
+nav a{
+text-decoration:none;
+color:var(--rosa);
+font-weight:bold;
+font-size:18px;
+}
+
+/* SECCIONES */
+section{
+padding:60px 20px;
+text-align:center;
+}
+
+h2{
+font-size:35px;
+margin-bottom:30px;
+color:var(--rosa);
+}
+
+/* CARDS */
+.cards{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+}
+
+.card{
+background:white;
+width:300px;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.10);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:260px;
+object-fit:cover;
+}
+
+.card h3{
+font-size:25px;
+margin:15px 0 10px;
+color:var(--celeste);
+}
+
+.card p{
+padding:0 15px 20px;
+font-size:18px;
+}
+
+.contenedor-nosotros{
+max-width:900px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+text-align:left;
+line-height:1.8;
+font-size:18px;
+}
+
+/* INFO */
+.contenedor-contacto{
+  max-width:900px;
+  margin:auto;
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,.08);
+  display:flex;
+  align-items:center; /* centra el texto con el mapa */
+  gap:20px;
+  text-align:left;
+  line-height:1.8;
+  font-size:18px;
+}
+
+.info {
+  flex: 1;
+}
+
+.mapa{
+  flex:1;
+  display:flex;
+  justify-content:center;
+}
+/* FOOTER */
+footer{
+background:var(--celeste);
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+font-size:18px;
+}
+
+
+
+@media(max-width:700px){
+header h1{font-size:32px;}
+nav{flex-direction:column;gap:10px;}
+.cards{flex-direction:column;align-items:center;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<a href="#"><img src="img/logo2.png" alt="Logo Dulce Cucharita"></a>
+<h1>DULCE CUCHARITA</h1>
+<p>Antojos a cucharadas 🍨</p>
+</header>
+
+<nav>
+<a href="#cuchareables">Cuchareables</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#contacto">Contáctanos</a>
+</nav>
+
+<section id="cuchareables">
+<h2>🍓 Nuestros Cuchareables</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="img/Limonada.png" alt="Limonada de Coco">
+<h3>Limonada de Coco</h3>
+<p>Delicioso sabor tropical cremoso y refrescante.</p>
+</div>
+
+<div class="card">
+<img src="img/fresas.png" alt="Alfajor y Fresa">
+<h3>Alfajor y Fresa</h3>
+<p>Una mezcla perfecta de crema suave con fresas frescas.</p>
+</div>
+
+<div class="card">
+<img src="img/maracuya.png" alt="Maracululo">
+<h3>Maracululo</h3>
+<p>Postre cremoso con irresistible salsa natural de maracululo.</p>
+</div>
+
+</div>
+</section>
+
+<section id="nosotros">
+<h2>💖 Sobre Nosotros</h2>
+
+<div class="contenedor-nosotros">
+<p><b>MISIÓN:</b> Ofrecer postres cuchareables deliciosos, frescos y hechos con amor, brindando momentos dulces y especiales a cada cliente.</p>
+<br>
+<p><b>VISIÓN:</b> Ser un emprendimiento reconocido en la ciudad por la calidad y creatividad de nuestros postres, creciendo poco a poco hasta tener nuestro propio local.</p>
+<br>
+<p><b>ESCRITURA:</b> Dulce Cucharita es un emprendimiento dedicado a la elaboración y venta de postres cuchareables con ingredientes de calidad y excelente servicio.</p>
+</div>
+</section>
+
+<section id="contacto">
+  <h2>📍 Contáctanos</h2>
+
+  <div class="contenedor-contacto">
+
+    <!-- TEXTO (izquierda) -->
+    <div class="info">
+      <p><b>Ciudad:</b> Palmira</p>
+      <p><b>Dirección:</b> Calle 30 #31-33</p>
+      <p><b>Teléfono:</b> 3128778435</p>
+      <p><b>Correo:</b> dulcecucharita83@gmail.com</p>
+    </div>
+
+    <!-- MAPA (derecha) -->
+    <div class="mapa">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3258.5016252577675!2d-76.29524720031633!3d3.532268753982746!2m3!1f0!2f0!3f0!3m2!1i1024!1i768!4f13.1!3m3!1m2!1s0x8e3a04e892ee5ced%3A0x641d628b9da7937a!2sPalmira%2C%20Valle%20del%20Cauca!5e0!3m2!1ses!2sco!4v1777252858920!5m2!1ses!2sco"
+      width="500" height="300" style="border:0;" loading="lazy"></iframe>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+© 2026 Dulce Cucharita 💖
+</footer>
+
+</body>
+</html>
